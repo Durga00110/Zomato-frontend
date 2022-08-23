@@ -1,0 +1,124 @@
+
+  .TABabout {
+    width: 208px;
+    height: 31px;
+    font-family:'Courier New';
+    font-size: 18px;
+    font-weight: 600;
+    font-stretch: normal;
+    font-style: normal;
+    line-height: 1.5;
+    letter-spacing: normal;
+    text-align: left;
+    color: #192f60;
+  }
+  
+  .TABhead {
+    height: 25px;
+    font-family: 'Courier New';
+    font-size: 18px;
+    font-weight: 600;
+    font-stretch: normal;
+    font-style: normal;
+    line-height: 1.5;
+    letter-spacing: normal;
+    text-align: left;
+    color: #192f60;
+  }
+  
+  .TABvalue {
+    height: 30px;
+    font-family: Poppins;
+    font-size: 16px;
+    font-weight: normal;
+    font-stretch: normal;
+    font-style: normal;
+    line-height: 1.88;
+    letter-spacing: normal;
+    text-align: left;
+    color: #192f60;
+  }
+  
+  @media only screen and (max-width: 600px) {
+    .gallery-button {
+      position: absolute;
+      left: 55%;
+      top: 85%;
+      width: 200px;
+      height: 35px;
+      opacity: 0.6;
+      border-radius: 3px;
+      background-color: #ffffff;
+    }
+  }
+  #TABli{
+    
+    font-family: 'Courier New';
+    text-align: left;
+    color: #192f60;
+  }
+  .TABAverage{
+    width: 181px;
+    height: 31px;
+    font-family:'Courier New';
+    font-size: 18px;
+    font-weight: 600;
+    font-stretch: normal;
+    font-style: normal;
+    line-height: 1.5;
+    letter-spacing: normal;
+    text-align: left;
+    color: #192f60;
+  }
+  .tabimage1{
+    height: 150px;
+    border: 1px solid black;
+    border-radius: 10px;
+    box-shadow: 0 0 11px;
+    width: 200px;
+  }
+  .tabimage2{
+    height: 150px;
+    border: 1px solid black;
+    border-radius: 10px;
+    box-shadow: 0 0 11px;
+    position: relative;
+    left: 21px;
+    width: 200px;
+  }
+  .tabimage3{
+    height: 150px;
+    border: 1px solid black;
+    border-radius: 10px;
+    box-shadow: 0 0 11px;
+    position: relative;
+    left: 41px;
+    width: 200px;
+  }
+  .tabimage4{
+    height: 150px;
+    border: 1px solid black;
+    border-radius: 10px;
+    box-shadow: 0 0 11px;
+    position: relative;
+    left: 61px;
+    width: 200px;
+  }
+  .tabimage5{
+    height: 150px;
+    border: 1px solid black;
+    border-radius: 10px;
+    box-shadow: 0 0 11px;
+    position: relative;
+    left: 81px;
+    width: 200px;
+  }
+  .Adressparagraph{
+    font-size: 20px;
+    font-weight: bold;
+    font-family: serif;
+  }
+  .react-tabs__tab--selected {
+    border-radius: 40px;
+    background-color: azure;
+  }

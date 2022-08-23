@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body{
+  height: 100vh;
+}
+.detailsheader {
+  height: 60px;
+  width: 100%;
+  background-color:rgb(227 43 43);
+}
+.detailslogo {
+  background-color: white;
+  color: red;
+  height: 37px;
+  width: 37px;
+  border-radius: 50px;
+  border: 1px solid white;
+  text-align: center;
+  position: relative;
+  top: 10px;
+  left: 85px;
+}
+.detailsnavigation {
+  display: flex;
+  flex-direction: row;
+  justify-content: right;
+}
+.detailsaccount {
+  border: 2px solid white;
+  padding-left: 15px;
+  padding-right: 15px;
+  padding-top: 7px;
+  padding-bottom: 7px;
+  color: white;
+  text-decoration: none;
+  position: relative;
+  bottom: 26px;
+  right: 26px;
+  cursor: pointer;
+}
+.detailsaccount:hover{
+  color: black;
+  background-color: white;
+  transition: 0.4s;
+}
+.detailslogin {
+  text-decoration: none;
+  position: relative;
+  right: 20px;
+  color: white;
+  bottom: 18px;
+  right: 78px;
+  cursor: pointer;
+}
+.detailslogin:hover{
+  color: black;
+  transition: 1s;
+}
+h2 {
+  font-size: 25px;
+  color:black;
+}
+#Detailspageimage {
+    margin-left: 140px;
+    margin-top: 30px;
+    border: 2px solid rgb(114, 114, 230);
+    box-shadow: 0 0 2px;
+}
+.detailsheading{
+    margin-left: 140px;
+    color: #192f60;
+    font-size: 30px;
+    font-weight: bold;
+    font-family: Georgia, "Times New Roman", Times, serif;
+    padding-left: 0px;
+}
+.detailstabs{
+    margin-left: 140px;
+}
+.react-tabs{
+    width: 1087px;
+}
+.container-header{
+  height: 400px;
+  width: 500px;
+  background-color: red;
+
+}
+#logoutButton{
+  width: 90px;
+    background: red;
+    border: none;
+    color: white;
+}
+#logoutButton:hover{
+  background-color: white;
+  color: black;
+  transition: 1s;
+}

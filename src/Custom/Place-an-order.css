@@ -1,0 +1,52 @@
+.Place-an-Order-modal{
+    background-color: #e2e6f1;
+    color: black;
+    
+}
+
+.Place-menu{
+    color: #1a2891;
+    
+} 
+.close{
+    background: none;
+    border: none;
+    color: red;
+    font-weight: bold;
+    
+}
+.ReactModal__Content{
+    position: absolute;
+    inset: 40px;
+    border: 1px solid rgb(204, 204, 204);
+    background: lightgray;
+    overflow: auto;
+    border-radius: 4px;
+    outline: none;
+    padding: 20px;
+    box-shadow: 0 0 7px;
+}
+.Remove-itemPrice{
+    position: relative;
+    left: 13px;
+    
+}
+.REMOVE{
+    background: #e55a5a;
+    height: 34px;
+    width: 60px;
+    border-radius: 50px;
+    color: black;
+}
+.ADD{
+    background: #56dd56;
+    height: 34px;
+    width: 60px;
+    border-radius: 50px;
+    color: black;
+}
+.payNow{
+    display: flex;
+    justify-content: space-between;
+}
+

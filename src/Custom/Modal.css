@@ -1,0 +1,37 @@
+.ReactModal__Content {
+  position: absolute;
+  inset: 40px;
+  border: 1px solid rgb(204, 204, 204);
+  overflow: auto;
+  border-radius: 10px;
+  outline: none;
+  padding: 20px;
+  height: 500px;
+  width: 400px;
+  margin-right: auto;
+  margin-left: auto;
+  border-radius: 20px;
+  box-shadow: 0px 0px 4px;
+
+}
+.Createheading{
+  text-align: center;
+  color: black;
+  font-style: normal;
+  font-weight: bold;
+}
+.Login-span{
+  position: relative;
+  left: 16px;
+}
+.close{
+    float: right;
+    position: relative;
+    bottom: 3px;
+}
+#username{
+  width: 286px;
+    border-radius: 4px;
+    color: black;
+    font-style: normal;
+}
